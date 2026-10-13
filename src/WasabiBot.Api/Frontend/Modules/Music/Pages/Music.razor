@@ -1,6 +1,6 @@
 @namespace WasabiBot.Api.Frontend.Modules.Music
 @page "/"
-@attribute [Authorize(Policy = "DiscordGuildMember")]
+@attribute [AllowAnonymous]
 @rendermode InteractiveServer
 
 <MusicShell ActivePage="MusicPageKind.Live" />

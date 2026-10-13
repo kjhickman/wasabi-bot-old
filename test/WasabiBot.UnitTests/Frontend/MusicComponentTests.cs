@@ -39,6 +39,29 @@ public class MusicComponentTests : IDisposable
     }
 
     [Test]
+    public async Task Render_AuthenticatedUserWithoutGuildAccess_ShowsAccessRequiredWithoutLoadingMusic()
+    {
+        _context.Services.AddSingleton<IAuthorizationService>(new TestAuthorizationService(false));
+        var dashboardService = Substitute.For<IMusicDashboardService>();
+        _context.Services.AddSingleton(dashboardService);
+        _context.Services.AddSingleton(Substitute.For<IMusicDashboardControlService>());
+        _context.Services.AddSingleton(Substitute.For<IMusicDashboardSearchService>());
+        _context.Services.AddSingleton(Substitute.For<IMusicDashboardQueueService>());
+        _context.Services.AddSingleton(Substitute.For<IMusicFavoritesService>());
+        _context.Renderer.SetRendererInfo(new RendererInfo("Static", false));
+
+        var user = ClaimsPrincipalBuilder.Create()
+            .AsDiscordUser("123456789", "kyle")
+            .Build();
+
+        var cut = _context.RenderWithAuthentication<Music>(new AuthenticationState(user));
+
+        await Assert.That(cut.Find("#guild-access-required-heading").TextContent).Contains("Access requires a shared Discord server");
+        await Assert.That(cut.FindAll("#music-shell").Count).IsEqualTo(0);
+        await dashboardService.DidNotReceive().GetActiveSessionAsync(Arg.Any<ulong>(), Arg.Any<CancellationToken>());
+    }
+
+    [Test]
     public async Task Render_AuthenticatedUserInJoinableVoiceChannel_ShowsJoinPrompt()
     {
         _context.Services.AddSingleton<IAuthorizationService>(new TestAuthorizationService(true));
