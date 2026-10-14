@@ -20,10 +20,10 @@ dotnet ef migrations add AddInteractionIndexes \
   --startup-project src/WasabiBot.Migrations/WasabiBot.Migrations.csproj
 ```
 
-If `dotnet ef` is not installed, run:
+Restore the repository's pinned EF Core CLI tool before running these commands:
 
 ```bash
-dotnet tool install --global dotnet-ef
+dotnet tool restore --tool-manifest dotnet-tools.json
 ```
 
 ## Apply migrations

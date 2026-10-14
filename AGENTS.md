@@ -1,6 +1,6 @@
 # Wasabi Bot
 
-Wasabi Bot is a .NET 10 Discord bot built with NetCord. Keep this file short and use it as onboarding context; read the referenced files only when they are relevant to the task.
+Wasabi Bot is a .NET 11 Discord bot built with NetCord. Keep this file short and use it as onboarding context; read the referenced files only when they are relevant to the task.
 
 ## What This Repo Contains
 
@@ -12,7 +12,7 @@ Wasabi Bot is a .NET 10 Discord bot built with NetCord. Keep this file short and
 
 ## How To Work In This Repo
 
-- Prerequisites: .NET 10 SDK and Aspire CLI 13
+- Prerequisites: .NET 11 RC1 SDK or later and Aspire CLI 13.6
 - Restore dependencies with `dotnet restore WasabiBot.slnx`
 - Start the app from the repo root with `aspire start`
 - Use the `aspire` skill when running or debugging the local distributed app

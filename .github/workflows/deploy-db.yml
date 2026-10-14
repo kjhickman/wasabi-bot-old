@@ -11,7 +11,7 @@ on:
       fly-image:
         description: Fly image to deploy for the database app.
         required: false
-        default: flyio/postgres-flex:17.2
+        default: flyio/postgres-flex:17.7
         type: string
     secrets:
       FLY_API_TOKEN:
@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
         with:
           fetch-depth: 1
 

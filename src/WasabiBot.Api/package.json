@@ -6,8 +6,11 @@
     "watch:css": "tailwindcss -i ./Frontend/Styles/app.css -o ./wwwroot/app.css --watch"
   },
   "devDependencies": {
-    "@tailwindcss/cli": "^4.3.0",
-    "daisyui": "^5.5.20",
-    "tailwindcss": "^4.3.0"
+    "@tailwindcss/cli": "^4.3.3",
+    "daisyui": "^5.7.50",
+    "tailwindcss": "^4.3.3"
+  },
+  "overrides": {
+    "@parcel/watcher": "2.6.0"
   }
 }

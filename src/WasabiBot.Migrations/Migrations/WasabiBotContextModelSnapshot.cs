@@ -13,11 +13,6 @@ namespace WasabiBot.Migrations.Migrations
     [DbContext(typeof(WasabiBotContext))]
     partial class WasabiBotContextModelSnapshot : ModelSnapshot
     {
-        // If you encounter a merge conflict in the line below, it means you need to
-        // discard one of the migration branches and recreate its migrations on top of
-        // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-        public override string LatestMigrationId => "20260516004123_AddDataProtectionKeys";
-
         protected override void BuildModel(ModelBuilder modelBuilder)
         {
 #pragma warning disable 612, 618

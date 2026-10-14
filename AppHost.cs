@@ -1,4 +1,4 @@
-#:sdk Aspire.AppHost.Sdk@13.3.5
+#:sdk Aspire.AppHost.Sdk@13.6.1
 #:package Aspire.Hosting.PostgreSQL
 #:property TargetFramework=net10.0
 #:property RollForward=Major

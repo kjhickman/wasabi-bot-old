@@ -6,7 +6,7 @@ Wasabi Bot is a .NET Discord bot built using [NetCord](https://github.com/NetCor
 
 ### Prerequisites
 
-- [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
+- [.NET 11 RC1 SDK or later](https://dotnet.microsoft.com/en-us/download/dotnet/11.0)
 - [Aspire CLI](https://aspire.dev/get-started/install-cli/)
 - [Bun](https://bun.sh/)
 - Docker

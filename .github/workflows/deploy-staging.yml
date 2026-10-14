@@ -21,7 +21,7 @@ jobs:
   tests:
     uses: ./.github/workflows/tests.yml
     with:
-      dotnet-version: 11.0.100-preview.4.26230.115
+      dotnet-version: 11.0.100-rc.2.26504.105
 
   lavalink:
     needs: tests
